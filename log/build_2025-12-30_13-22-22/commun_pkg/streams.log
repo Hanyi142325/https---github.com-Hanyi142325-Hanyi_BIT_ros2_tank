@@ -1,0 +1,46 @@
+[0.480s] Invoking command in '/home/shinzan/comm_wkspc/src/commun_pkg': PYTHONPATH=/home/shinzan/comm_wkspc/build/commun_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/commun_pkg build --build-base /home/shinzan/comm_wkspc/build/commun_pkg/build install --record /home/shinzan/comm_wkspc/build/commun_pkg/install.log --single-version-externally-managed install_data
+[0.612s] running egg_info
+[0.613s] creating ../../build/commun_pkg/commun_pkg.egg-info
+[0.613s] writing ../../build/commun_pkg/commun_pkg.egg-info/PKG-INFO
+[0.613s] writing dependency_links to ../../build/commun_pkg/commun_pkg.egg-info/dependency_links.txt
+[0.613s] writing entry points to ../../build/commun_pkg/commun_pkg.egg-info/entry_points.txt
+[0.613s] writing requirements to ../../build/commun_pkg/commun_pkg.egg-info/requires.txt
+[0.613s] writing top-level names to ../../build/commun_pkg/commun_pkg.egg-info/top_level.txt
+[0.613s] writing manifest file '../../build/commun_pkg/commun_pkg.egg-info/SOURCES.txt'
+[0.614s] reading manifest file '../../build/commun_pkg/commun_pkg.egg-info/SOURCES.txt'
+[0.614s] writing manifest file '../../build/commun_pkg/commun_pkg.egg-info/SOURCES.txt'
+[0.615s] running build
+[0.615s] running build_py
+[0.615s] creating /home/shinzan/comm_wkspc/build/commun_pkg/build
+[0.615s] creating /home/shinzan/comm_wkspc/build/commun_pkg/build/lib
+[0.615s] creating /home/shinzan/comm_wkspc/build/commun_pkg/build/lib/commun_pkg
+[0.615s] copying commun_pkg/coverts.py -> /home/shinzan/comm_wkspc/build/commun_pkg/build/lib/commun_pkg
+[0.615s] copying commun_pkg/__init__.py -> /home/shinzan/comm_wkspc/build/commun_pkg/build/lib/commun_pkg
+[0.615s] copying commun_pkg/chassis_commu_node.py -> /home/shinzan/comm_wkspc/build/commun_pkg/build/lib/commun_pkg
+[0.615s] copying commun_pkg/serial_port.py -> /home/shinzan/comm_wkspc/build/commun_pkg/build/lib/commun_pkg
+[0.615s] copying commun_pkg/crc.py -> /home/shinzan/comm_wkspc/build/commun_pkg/build/lib/commun_pkg
+[0.615s] running install
+[0.615s] running install_lib
+[0.616s] creating /home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages/commun_pkg
+[0.616s] copying /home/shinzan/comm_wkspc/build/commun_pkg/build/lib/commun_pkg/coverts.py -> /home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages/commun_pkg
+[0.616s] copying /home/shinzan/comm_wkspc/build/commun_pkg/build/lib/commun_pkg/__init__.py -> /home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages/commun_pkg
+[0.616s] copying /home/shinzan/comm_wkspc/build/commun_pkg/build/lib/commun_pkg/chassis_commu_node.py -> /home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages/commun_pkg
+[0.616s] copying /home/shinzan/comm_wkspc/build/commun_pkg/build/lib/commun_pkg/serial_port.py -> /home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages/commun_pkg
+[0.616s] copying /home/shinzan/comm_wkspc/build/commun_pkg/build/lib/commun_pkg/crc.py -> /home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages/commun_pkg
+[0.617s] byte-compiling /home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages/commun_pkg/coverts.py to coverts.cpython-310.pyc
+[0.617s] byte-compiling /home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages/commun_pkg/__init__.py to __init__.cpython-310.pyc
+[0.617s] byte-compiling /home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages/commun_pkg/chassis_commu_node.py to chassis_commu_node.cpython-310.pyc
+[0.618s] byte-compiling /home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages/commun_pkg/serial_port.py to serial_port.cpython-310.pyc
+[0.619s] byte-compiling /home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages/commun_pkg/crc.py to crc.cpython-310.pyc
+[0.619s] running install_data
+[0.619s] creating /home/shinzan/comm_wkspc/install/commun_pkg/share/ament_index
+[0.619s] creating /home/shinzan/comm_wkspc/install/commun_pkg/share/ament_index/resource_index
+[0.619s] creating /home/shinzan/comm_wkspc/install/commun_pkg/share/ament_index/resource_index/packages
+[0.619s] copying resource/commun_pkg -> /home/shinzan/comm_wkspc/install/commun_pkg/share/ament_index/resource_index/packages
+[0.619s] copying package.xml -> /home/shinzan/comm_wkspc/install/commun_pkg/share/commun_pkg
+[0.619s] running install_egg_info
+[0.621s] Copying ../../build/commun_pkg/commun_pkg.egg-info to /home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages/commun_pkg-0.0.0-py3.10.egg-info
+[0.621s] running install_scripts
+[0.635s] Installing chassis_node script to /home/shinzan/comm_wkspc/install/commun_pkg/lib/commun_pkg
+[0.635s] writing list of installed files to '/home/shinzan/comm_wkspc/build/commun_pkg/install.log'
+[0.651s] Invoked command in '/home/shinzan/comm_wkspc/src/commun_pkg' returned '0': PYTHONPATH=/home/shinzan/comm_wkspc/build/commun_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/commun_pkg build --build-base /home/shinzan/comm_wkspc/build/commun_pkg/build install --record /home/shinzan/comm_wkspc/build/commun_pkg/install.log --single-version-externally-managed install_data

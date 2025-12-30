@@ -1,0 +1,21 @@
+[0.460s] Invoking command in '/home/shinzan/comm_wkspc/src/commun_pkg': PYTHONPATH=/home/shinzan/comm_wkspc/build/commun_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/commun_pkg build --build-base /home/shinzan/comm_wkspc/build/commun_pkg/build install --record /home/shinzan/comm_wkspc/build/commun_pkg/install.log --single-version-externally-managed install_data
+[0.593s] running egg_info
+[0.593s] writing ../../build/commun_pkg/commun_pkg.egg-info/PKG-INFO
+[0.593s] writing dependency_links to ../../build/commun_pkg/commun_pkg.egg-info/dependency_links.txt
+[0.594s] writing entry points to ../../build/commun_pkg/commun_pkg.egg-info/entry_points.txt
+[0.594s] writing requirements to ../../build/commun_pkg/commun_pkg.egg-info/requires.txt
+[0.594s] writing top-level names to ../../build/commun_pkg/commun_pkg.egg-info/top_level.txt
+[0.595s] reading manifest file '../../build/commun_pkg/commun_pkg.egg-info/SOURCES.txt'
+[0.595s] writing manifest file '../../build/commun_pkg/commun_pkg.egg-info/SOURCES.txt'
+[0.595s] running build
+[0.595s] running build_py
+[0.595s] running install
+[0.596s] running install_lib
+[0.597s] running install_data
+[0.597s] running install_egg_info
+[0.599s] removing '/home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages/commun_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[0.599s] Copying ../../build/commun_pkg/commun_pkg.egg-info to /home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages/commun_pkg-0.0.0-py3.10.egg-info
+[0.599s] running install_scripts
+[0.614s] Installing chassis_node script to /home/shinzan/comm_wkspc/install/commun_pkg/lib/commun_pkg
+[0.615s] writing list of installed files to '/home/shinzan/comm_wkspc/build/commun_pkg/install.log'
+[0.632s] Invoked command in '/home/shinzan/comm_wkspc/src/commun_pkg' returned '0': PYTHONPATH=/home/shinzan/comm_wkspc/build/commun_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/commun_pkg build --build-base /home/shinzan/comm_wkspc/build/commun_pkg/build install --record /home/shinzan/comm_wkspc/build/commun_pkg/install.log --single-version-externally-managed install_data

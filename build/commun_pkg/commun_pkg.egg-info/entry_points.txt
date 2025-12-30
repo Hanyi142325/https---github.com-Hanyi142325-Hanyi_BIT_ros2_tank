@@ -1,0 +1,3 @@
+[console_scripts]
+chassis_node = commun_pkg.chassis_commu_node:main
+

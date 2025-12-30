@@ -1,0 +1,144 @@
+[0.000000] (-) TimerEvent: {}
+[0.000496] (-) JobUnselected: {'identifier': 'commun_pkg'}
+[0.000604] (commun_cpp_pkg) JobQueued: {'identifier': 'commun_cpp_pkg', 'dependencies': OrderedDict()}
+[0.000673] (commun_cpp_pkg) JobStarted: {'identifier': 'commun_cpp_pkg'}
+[0.005635] (commun_cpp_pkg) JobProgress: {'identifier': 'commun_cpp_pkg', 'progress': 'cmake'}
+[0.006193] (commun_cpp_pkg) Command: {'cmd': ['/usr/bin/cmake', '/home/shinzan/comm_wkspc/src/commun_cpp_pkg', '-DCMAKE_INSTALL_PREFIX=/home/shinzan/comm_wkspc/install/commun_cpp_pkg'], 'cwd': '/home/shinzan/comm_wkspc/build/commun_cpp_pkg', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'shinzan'), ('SSH_CLIENT', '192.168.3.26 7770 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/shinzan/.vscode-server/cli/servers/Stable-994fd12f8d3a5aa16f17d42c041e5809167e845a/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/shinzan/.vscode-server/cli/servers/Stable-994fd12f8d3a5aa16f17d42c041e5809167e845a/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/shinzan'), ('OLDPWD', '/home/shinzan/comm_wkspc/src'), ('TERM_PROGRAM_VERSION', '1.107.1'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f5cb0f16-49af-4101-9601-75e8b0b6b2b5.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/shinzan/.vscode-server/cli/servers/Stable-994fd12f8d3a5aa16f17d42c041e5809167e845a/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/shinzan/.vscode-server/cli/servers/Stable-994fd12f8d3a5aa16f17d42c041e5809167e845a/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/shinzan/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/shinzan/comm_wkspc/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'shinzan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/shinzan/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/shinzan/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/shinzan/.vscode-server/cli/servers/Stable-994fd12f8d3a5aa16f17d42c041e5809167e845a/server/bin/remote-cli:/home/shinzan/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/shinzan/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/shinzan/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-6c284397dc766664.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/shinzan/.vscode-server/data/User/workspaceStorage/8469e6a0ea3b5abb78d2f288da8fe26e/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-a2d4bc247c.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/shinzan/comm_wkspc/install/commun_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/shinzan/comm_wkspc/build/commun_cpp_pkg'), ('SSH_CONNECTION', '192.168.3.26 7770 192.168.3.5 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/shinzan/comm_wkspc/install/commun_pkg:/opt/ros/humble')]), 'shell': False}
+[0.100014] (-) TimerEvent: {}
+[0.128439] (commun_cpp_pkg) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.200241] (-) TimerEvent: {}
+[0.206660] (commun_cpp_pkg) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.214586] (commun_cpp_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.269809] (commun_cpp_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.274498] (commun_cpp_pkg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.274768] (commun_cpp_pkg) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.275260] (commun_cpp_pkg) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.277585] (commun_cpp_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.300343] (-) TimerEvent: {}
+[0.333683] (commun_cpp_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.338292] (commun_cpp_pkg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.338597] (commun_cpp_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.338790] (commun_cpp_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.342041] (commun_cpp_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.400437] (-) TimerEvent: {}
+[0.445203] (commun_cpp_pkg) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.500535] (-) TimerEvent: {}
+[0.513612] (commun_cpp_pkg) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.547155] (commun_cpp_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.551155] (commun_cpp_pkg) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.557651] (commun_cpp_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.567581] (commun_cpp_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.580703] (commun_cpp_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.600768] (-) TimerEvent: {}
+[0.616801] (commun_cpp_pkg) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.619374] (commun_cpp_pkg) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.696150] (commun_cpp_pkg) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.700868] (-) TimerEvent: {}
+[0.717634] (commun_cpp_pkg) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.744638] (commun_cpp_pkg) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.752134] (commun_cpp_pkg) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.800990] (-) TimerEvent: {}
+[0.815866] (commun_cpp_pkg) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.816309] (commun_cpp_pkg) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.872041] (commun_cpp_pkg) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.873119] (commun_cpp_pkg) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.901051] (-) TimerEvent: {}
+[0.909599] (commun_cpp_pkg) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.918872] (commun_cpp_pkg) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[0.930434] (commun_cpp_pkg) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.980321] (commun_cpp_pkg) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.986111] (commun_cpp_pkg) StdoutLine: {'line': b'-- Generating done\n'}
+[0.988213] (commun_cpp_pkg) StdoutLine: {'line': b'-- Build files have been written to: /home/shinzan/comm_wkspc/build/commun_cpp_pkg\n'}
+[0.994260] (commun_cpp_pkg) CommandEnded: {'returncode': 0}
+[0.994771] (commun_cpp_pkg) JobProgress: {'identifier': 'commun_cpp_pkg', 'progress': 'build'}
+[0.995406] (commun_cpp_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/shinzan/comm_wkspc/build/commun_cpp_pkg', '--', '-j16', '-l16'], 'cwd': '/home/shinzan/comm_wkspc/build/commun_cpp_pkg', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'shinzan'), ('SSH_CLIENT', '192.168.3.26 7770 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/shinzan/.vscode-server/cli/servers/Stable-994fd12f8d3a5aa16f17d42c041e5809167e845a/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/shinzan/.vscode-server/cli/servers/Stable-994fd12f8d3a5aa16f17d42c041e5809167e845a/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/shinzan'), ('OLDPWD', '/home/shinzan/comm_wkspc/src'), ('TERM_PROGRAM_VERSION', '1.107.1'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f5cb0f16-49af-4101-9601-75e8b0b6b2b5.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/shinzan/.vscode-server/cli/servers/Stable-994fd12f8d3a5aa16f17d42c041e5809167e845a/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/shinzan/.vscode-server/cli/servers/Stable-994fd12f8d3a5aa16f17d42c041e5809167e845a/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/shinzan/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/shinzan/comm_wkspc/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'shinzan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/shinzan/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/shinzan/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/shinzan/.vscode-server/cli/servers/Stable-994fd12f8d3a5aa16f17d42c041e5809167e845a/server/bin/remote-cli:/home/shinzan/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/shinzan/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/shinzan/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-6c284397dc766664.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/shinzan/.vscode-server/data/User/workspaceStorage/8469e6a0ea3b5abb78d2f288da8fe26e/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-a2d4bc247c.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/shinzan/comm_wkspc/install/commun_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/shinzan/comm_wkspc/build/commun_cpp_pkg'), ('SSH_CONNECTION', '192.168.3.26 7770 192.168.3.5 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/shinzan/comm_wkspc/install/commun_pkg:/opt/ros/humble')]), 'shell': False}
+[1.001139] (-) TimerEvent: {}
+[1.032012] (commun_cpp_pkg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/chassis_node_cpp.dir/src/chassis_node.cpp.o\x1b[0m\n'}
+[1.101215] (-) TimerEvent: {}
+[1.201433] (-) TimerEvent: {}
+[1.301719] (-) TimerEvent: {}
+[1.401961] (-) TimerEvent: {}
+[1.502198] (-) TimerEvent: {}
+[1.602438] (-) TimerEvent: {}
+[1.702677] (-) TimerEvent: {}
+[1.802929] (-) TimerEvent: {}
+[1.903172] (-) TimerEvent: {}
+[2.003416] (-) TimerEvent: {}
+[2.103674] (-) TimerEvent: {}
+[2.203931] (-) TimerEvent: {}
+[2.304153] (-) TimerEvent: {}
+[2.404375] (-) TimerEvent: {}
+[2.504614] (-) TimerEvent: {}
+[2.506592] (commun_cpp_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shinzan/comm_wkspc/src/commun_cpp_pkg/src/chassis_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ChassisNode::rx_loop()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.506728] (commun_cpp_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shinzan/comm_wkspc/src/commun_cpp_pkg/src/chassis_node.cpp:115:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kcount\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.506772] (commun_cpp_pkg) StderrLine: {'line': b'  115 |         int \x1b[01;35m\x1b[Kcount\x1b[m\x1b[K = 0;\n'}
+[2.506807] (commun_cpp_pkg) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[2.604702] (-) TimerEvent: {}
+[2.704935] (-) TimerEvent: {}
+[2.805147] (-) TimerEvent: {}
+[2.905351] (-) TimerEvent: {}
+[3.005525] (-) TimerEvent: {}
+[3.105677] (-) TimerEvent: {}
+[3.205834] (-) TimerEvent: {}
+[3.305996] (-) TimerEvent: {}
+[3.406128] (-) TimerEvent: {}
+[3.506290] (-) TimerEvent: {}
+[3.606456] (-) TimerEvent: {}
+[3.706608] (-) TimerEvent: {}
+[3.806809] (-) TimerEvent: {}
+[3.907034] (-) TimerEvent: {}
+[4.007281] (-) TimerEvent: {}
+[4.107543] (-) TimerEvent: {}
+[4.207790] (-) TimerEvent: {}
+[4.308020] (-) TimerEvent: {}
+[4.408245] (-) TimerEvent: {}
+[4.508482] (-) TimerEvent: {}
+[4.608754] (-) TimerEvent: {}
+[4.708985] (-) TimerEvent: {}
+[4.809224] (-) TimerEvent: {}
+[4.909439] (-) TimerEvent: {}
+[5.009631] (-) TimerEvent: {}
+[5.109846] (-) TimerEvent: {}
+[5.210056] (-) TimerEvent: {}
+[5.310305] (-) TimerEvent: {}
+[5.410538] (-) TimerEvent: {}
+[5.510768] (-) TimerEvent: {}
+[5.611040] (-) TimerEvent: {}
+[5.711272] (-) TimerEvent: {}
+[5.811528] (-) TimerEvent: {}
+[5.911769] (-) TimerEvent: {}
+[6.011998] (-) TimerEvent: {}
+[6.112291] (-) TimerEvent: {}
+[6.212571] (-) TimerEvent: {}
+[6.281818] (commun_cpp_pkg) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable chassis_node_cpp\x1b[0m\n'}
+[6.312794] (-) TimerEvent: {}
+[6.413191] (-) TimerEvent: {}
+[6.513575] (-) TimerEvent: {}
+[6.565232] (commun_cpp_pkg) StdoutLine: {'line': b'[100%] Built target chassis_node_cpp\n'}
+[6.578927] (commun_cpp_pkg) CommandEnded: {'returncode': 0}
+[6.579449] (commun_cpp_pkg) JobProgress: {'identifier': 'commun_cpp_pkg', 'progress': 'install'}
+[6.587809] (commun_cpp_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/shinzan/comm_wkspc/build/commun_cpp_pkg'], 'cwd': '/home/shinzan/comm_wkspc/build/commun_cpp_pkg', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'shinzan'), ('SSH_CLIENT', '192.168.3.26 7770 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/shinzan/.vscode-server/cli/servers/Stable-994fd12f8d3a5aa16f17d42c041e5809167e845a/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/shinzan/.vscode-server/cli/servers/Stable-994fd12f8d3a5aa16f17d42c041e5809167e845a/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/shinzan'), ('OLDPWD', '/home/shinzan/comm_wkspc/src'), ('TERM_PROGRAM_VERSION', '1.107.1'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f5cb0f16-49af-4101-9601-75e8b0b6b2b5.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/shinzan/.vscode-server/cli/servers/Stable-994fd12f8d3a5aa16f17d42c041e5809167e845a/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/shinzan/.vscode-server/cli/servers/Stable-994fd12f8d3a5aa16f17d42c041e5809167e845a/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/shinzan/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/shinzan/comm_wkspc/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'shinzan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/shinzan/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/shinzan/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/shinzan/.vscode-server/cli/servers/Stable-994fd12f8d3a5aa16f17d42c041e5809167e845a/server/bin/remote-cli:/home/shinzan/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/shinzan/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/shinzan/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-6c284397dc766664.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/shinzan/.vscode-server/data/User/workspaceStorage/8469e6a0ea3b5abb78d2f288da8fe26e/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-a2d4bc247c.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/shinzan/comm_wkspc/install/commun_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/shinzan/comm_wkspc/build/commun_cpp_pkg'), ('SSH_CONNECTION', '192.168.3.26 7770 192.168.3.5 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/shinzan/comm_wkspc/install/commun_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/shinzan/comm_wkspc/install/commun_pkg:/opt/ros/humble')]), 'shell': False}
+[6.594278] (commun_cpp_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.594410] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/lib/commun_cpp_pkg/chassis_node_cpp\n'}
+[6.597409] (commun_cpp_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/shinzan/comm_wkspc/install/commun_cpp_pkg/lib/commun_cpp_pkg/chassis_node_cpp" to ""\n'}
+[6.597532] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/include\n'}
+[6.597737] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/include/commun_cpp_pkg\n'}
+[6.597780] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/include/commun_cpp_pkg/protocol.hpp\n'}
+[6.597864] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/ament_index/resource_index/package_run_dependencies/commun_cpp_pkg\n'}
+[6.597917] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/ament_index/resource_index/parent_prefix_path/commun_cpp_pkg\n'}
+[6.597973] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/environment/ament_prefix_path.sh\n'}
+[6.598046] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/environment/ament_prefix_path.dsv\n'}
+[6.598119] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/environment/path.sh\n'}
+[6.598227] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/environment/path.dsv\n'}
+[6.598326] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/local_setup.bash\n'}
+[6.598434] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/local_setup.sh\n'}
+[6.598543] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/local_setup.zsh\n'}
+[6.598649] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/local_setup.dsv\n'}
+[6.598765] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/package.dsv\n'}
+[6.598898] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/ament_index/resource_index/packages/commun_cpp_pkg\n'}
+[6.599027] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/cmake/commun_cpp_pkgConfig.cmake\n'}
+[6.599109] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/cmake/commun_cpp_pkgConfig-version.cmake\n'}
+[6.599211] (commun_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/package.xml\n'}
+[6.600634] (commun_cpp_pkg) CommandEnded: {'returncode': 0}
+[6.610245] (commun_cpp_pkg) JobEnded: {'identifier': 'commun_cpp_pkg', 'rc': 0}
+[6.610785] (-) EventReactorShutdown: {}

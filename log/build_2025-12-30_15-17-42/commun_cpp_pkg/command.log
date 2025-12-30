@@ -1,0 +1,4 @@
+Invoking command in '/home/shinzan/comm_wkspc/build/commun_cpp_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/shinzan/comm_wkspc/build/commun_cpp_pkg -- -j16 -l16
+Invoked command in '/home/shinzan/comm_wkspc/build/commun_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/shinzan/comm_wkspc/build/commun_cpp_pkg -- -j16 -l16
+Invoking command in '/home/shinzan/comm_wkspc/build/commun_cpp_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/shinzan/comm_wkspc/build/commun_cpp_pkg
+Invoked command in '/home/shinzan/comm_wkspc/build/commun_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/shinzan/comm_wkspc/build/commun_cpp_pkg

@@ -1,0 +1,33 @@
+[0.010s] Invoking command in '/home/shinzan/comm_wkspc/build/commun_cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/shinzan/comm_wkspc/install/commun_pkg:/opt/ros/humble /usr/bin/cmake --build /home/shinzan/comm_wkspc/build/commun_cpp_pkg -- -j16 -l16
+[0.041s] [35m[1mConsolidate compiler generated dependencies of target chassis_node_cpp[0m
+[0.055s] [ 50%] [32mBuilding CXX object CMakeFiles/chassis_node_cpp.dir/src/chassis_node.cpp.o[0m
+[1.435s] [01m[K/home/shinzan/comm_wkspc/src/commun_cpp_pkg/src/chassis_node.cpp:[m[K In member function ‘[01m[Kvoid ChassisNode::rx_loop()[m[K’:
+[1.435s] [01m[K/home/shinzan/comm_wkspc/src/commun_cpp_pkg/src/chassis_node.cpp:116:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcount[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.435s]   116 |         int [01;35m[Kcount[m[K = 0;
+[1.435s]       |             [01;35m[K^~~~~[m[K
+[5.156s] [100%] [32m[1mLinking CXX executable chassis_node_cpp[0m
+[5.412s] [100%] Built target chassis_node_cpp
+[5.426s] Invoked command in '/home/shinzan/comm_wkspc/build/commun_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/shinzan/comm_wkspc/install/commun_pkg:/opt/ros/humble /usr/bin/cmake --build /home/shinzan/comm_wkspc/build/commun_cpp_pkg -- -j16 -l16
+[5.435s] Invoking command in '/home/shinzan/comm_wkspc/build/commun_cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/shinzan/comm_wkspc/install/commun_pkg:/opt/ros/humble /usr/bin/cmake --install /home/shinzan/comm_wkspc/build/commun_cpp_pkg
+[5.440s] -- Install configuration: ""
+[5.440s] -- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/lib/commun_cpp_pkg/chassis_node_cpp
+[5.443s] -- Set runtime path of "/home/shinzan/comm_wkspc/install/commun_cpp_pkg/lib/commun_cpp_pkg/chassis_node_cpp" to ""
+[5.443s] -- Up-to-date: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/include
+[5.443s] -- Up-to-date: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/include/commun_cpp_pkg
+[5.443s] -- Up-to-date: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/include/commun_cpp_pkg/protocol.hpp
+[5.443s] -- Up-to-date: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/ament_index/resource_index/package_run_dependencies/commun_cpp_pkg
+[5.443s] -- Up-to-date: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/ament_index/resource_index/parent_prefix_path/commun_cpp_pkg
+[5.443s] -- Up-to-date: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/environment/ament_prefix_path.sh
+[5.443s] -- Up-to-date: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/environment/ament_prefix_path.dsv
+[5.443s] -- Up-to-date: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/environment/path.sh
+[5.443s] -- Up-to-date: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/environment/path.dsv
+[5.443s] -- Up-to-date: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/local_setup.bash
+[5.443s] -- Up-to-date: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/local_setup.sh
+[5.443s] -- Up-to-date: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/local_setup.zsh
+[5.443s] -- Up-to-date: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/local_setup.dsv
+[5.443s] -- Installing: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/package.dsv
+[5.443s] -- Up-to-date: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/ament_index/resource_index/packages/commun_cpp_pkg
+[5.443s] -- Up-to-date: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/cmake/commun_cpp_pkgConfig.cmake
+[5.443s] -- Up-to-date: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/cmake/commun_cpp_pkgConfig-version.cmake
+[5.443s] -- Up-to-date: /home/shinzan/comm_wkspc/install/commun_cpp_pkg/share/commun_cpp_pkg/package.xml
+[5.444s] Invoked command in '/home/shinzan/comm_wkspc/build/commun_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/shinzan/comm_wkspc/install/commun_pkg:/opt/ros/humble /usr/bin/cmake --install /home/shinzan/comm_wkspc/build/commun_cpp_pkg
